@@ -2,6 +2,8 @@
 
 A gamified productivity app built with Flutter: real-world tasks become quests that award XP, level up a career path and unlock badges.
 
+![LifeRPG home screen showing level, XP progress and today's quests](screenshots/01_home.png)
+
 ## Features
 
 - Career paths with level titles and progression

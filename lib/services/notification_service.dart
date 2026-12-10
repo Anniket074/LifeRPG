@@ -31,10 +31,18 @@ class NotificationService {
 
 // Linux and Windows initialization settings are omitted for mobile-only support.
 
+    const WindowsInitializationSettings initializationSettingsWindows =
+        WindowsInitializationSettings(
+      appName: 'LifeRPG',
+      appUserModelId: 'com.anniket.liferpg',
+      guid: 'b7f1c2d4-8a3e-4f6b-9c1d-2e3f4a5b6c7d',
+    );
+
     final InitializationSettings initializationSettings = InitializationSettings(
       android: initializationSettingsAndroid,
       iOS: initializationSettingsDarwin,
       macOS: initializationSettingsDarwin,
+      windows: initializationSettingsWindows,
     );
 
     await _flutterLocalNotificationsPlugin.initialize(settings: initializationSettings);
