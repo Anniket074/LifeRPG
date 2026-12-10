@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Obsidian Odyssey - Home</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-fixed-variant": "#005236",
+                    "on-secondary-container": "#00311f",
+                    "on-secondary-fixed": "#002113",
+                    "on-background": "#FFFFFF",
+                    "secondary-container": "#00a572",
+                    "on-tertiary-fixed": "#2a1700",
+                    "on-tertiary-container": "#ffe1c0",
+                    "tertiary-container": "#905b00",
+                    "on-error": "#690005",
+                    "on-tertiary": "#472a00",
+                    "surface-container-lowest": "#000000",
+                    "on-surface": "#FFFFFF",
+                    "primary": "#d0bcff",
+                    "secondary-fixed": "#6ffbbe",
+                    "tertiary-fixed": "#ffddb8",
+                    "secondary-fixed-dim": "#4edea3",
+                    "inverse-primary": "#6d3bd7",
+                    "on-primary": "#3c0091",
+                    "surface-dim": "#000000",
+                    "primary-fixed": "#e9ddff",
+                    "on-secondary": "#003824",
+                    "on-surface-variant": "#A1A1AA",
+                    "secondary": "#4edea3",
+                    "tertiary-fixed-dim": "#ffb95f",
+                    "on-primary-fixed-variant": "#5516be",
+                    "primary-fixed-dim": "#d0bcff",
+                    "primary-container": "#7645e0",
+                    "surface": "#000000",
+                    "surface-tint": "#d0bcff",
+                    "surface-container-highest": "#1A1A1A",
+                    "error": "#ffb4ab",
+                    "surface-variant": "#121212",
+                    "tertiary": "#ffb95f",
+                    "surface-container-low": "#0A0A0A",
+                    "inverse-on-surface": "#000000",
+                    "error-container": "#93000a",
+                    "on-primary-fixed": "#23005c",
+                    "inverse-surface": "#FFFFFF",
+                    "surface-container": "#0F0F0F",
+                    "surface-bright": "#1A1A1A",
+                    "on-error-container": "#ffdad6",
+                    "on-tertiary-fixed-variant": "#653e00",
+                    "outline-variant": "#27272A",
+                    "outline": "#52525B",
+                    "on-primary-container": "#ece1ff",
+                    "background": "#000000",
+                    "surface-container-high": "#121212"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "spacing": {},
+            "fontFamily": {
+                    "headline": [
+                            "Manrope", "sans-serif"
+                    ],
+                    "body": [
+                            "Inter", "sans-serif"
+                    ],
+                    "label": [
+                            "Inter", "sans-serif"
+                    ]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { background-color: #000000; color: #FFFFFF; }
+        .glass-panel { background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body min-h-screen relative pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-black/80 backdrop-blur-xl border-b border-white/5">
+<div class="flex justify-between items-center px-6 h-16 w-full max-w-7xl mx-auto">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full overflow-hidden bg-zinc-800">
+<img alt="Avatar" class="w-full h-full object-cover" data-alt="Portrait of a young professional wearing a dark jacket, well-lit against a clean studio background, conveying confidence." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOnxPea6UDN-7NloeCCI2NsB_s-dQewY3dQxQPZaAwpCcqRha0VfwtD4aZYqKzRn-GGrDsMPLD_MqrNrSJhWuEFQEPu1yu01XEddjKyYfC-1sletTzNn5RFNvqSXiuHTGnECJUtmu9kIq80nvTrt9Mb9ZpQeiJHKCMXD2cz3D4FAQWP_QlGHWVbt5y7pQRpO5-015hpSWcAWlrAH_dfxiQHzDC6porjjGlxjm_bLl0tEEWaSNvLcJP2TgpQSf_-BOeKEr9l-JvXP8"/>
+</div>
+<span class="text-xl font-black tracking-tighter text-white font-['Manrope']">Obsidian Odyssey</span>
+</div>
+<button class="w-10 h-10 rounded-full flex items-center justify-center text-zinc-400 hover:bg-zinc-800 transition-colors hover:scale-95 duration-150">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</div>
+</header>
+<!-- Main Canvas -->
+<main class="pt-24 px-6 max-w-2xl mx-auto flex flex-col gap-10">
+<!-- Header / Player Status Section -->
+<section class="flex flex-col gap-6 relative">
+<div class="flex justify-between items-start">
+<div>
+<h1 class="font-headline text-3xl font-extrabold tracking-tight text-white">Level 8</h1>
+<p class="font-body text-body-md text-zinc-400 mt-1">Junior Game Developer</p>
+</div>
+<div class="bg-zinc-900 px-4 py-2 rounded-full border border-white/5 flex items-center gap-2 shadow-2xl">
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+<span class="font-headline font-bold text-sm text-tertiary">6 day streak</span>
+</div>
+</div>
+<!-- XP Bar -->
+<div class="bg-[#0A0A0A] border border-white/5 rounded-2xl p-6 flex flex-col gap-4">
+<div class="flex justify-between items-end">
+<span class="font-label text-[10px] uppercase tracking-widest text-zinc-500 font-bold">Current Quest Rank</span>
+<span class="font-headline font-bold text-primary">320 <span class="text-zinc-500 text-sm font-medium">/ 500 XP</span></span>
+</div>
+<div class="w-full bg-zinc-900 h-2.5 rounded-full overflow-hidden">
+<div class="h-full bg-gradient-to-r from-primary to-primary-container rounded-full shadow-[0_0_12px_rgba(208,188,255,0.4)]" style="width: 64%;"></div>
+</div>
+</div>
+</section>
+<!-- Primary Action -->
+<section class="relative z-10">
+<button class="w-full bg-gradient-to-br from-primary to-primary-container text-on-primary font-headline font-extrabold text-lg py-5 px-8 rounded-2xl shadow-[0_20px_40px_rgba(118,69,224,0.3)] hover:scale-[0.98] active:scale-[0.96] transition-all flex justify-between items-center group">
+<span>Start Last Task</span>
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</section>
+<!-- Today's Quests -->
+<section class="flex flex-col gap-6 pt-4">
+<div class="flex items-center justify-between">
+<h2 class="font-headline text-2xl font-bold text-white tracking-tight">Today's Quests</h2>
+<button class="text-primary text-sm font-semibold hover:text-primary-container transition-colors">View All</button>
+</div>
+<div class="flex flex-col gap-4">
+<!-- Quest Card 1 -->
+<div class="bg-zinc-900/50 border border-white/5 rounded-2xl p-5 relative overflow-hidden flex items-center justify-between group cursor-pointer hover:bg-zinc-800/80 transition-all">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-primary"></div>
+<div class="flex items-center gap-4 pl-2">
+<div class="w-12 h-12 rounded-xl bg-zinc-800 flex items-center justify-center text-primary border border-white/5 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined">code</span>
+</div>
+<div>
+<h3 class="font-headline text-lg font-bold text-white">Refactor Movement Logic</h3>
+<p class="font-body text-sm text-zinc-500 mt-0.5">Physics Engine • High Priority</p>
+</div>
+</div>
+<div class="bg-black/40 text-primary-fixed border border-white/10 px-3 py-1 rounded-full text-[11px] font-bold">
+                        +50 XP
+                    </div>
+</div>
+<!-- Quest Card 2 -->
+<div class="bg-zinc-900/50 border border-white/5 rounded-2xl p-5 relative overflow-hidden flex items-center justify-between group cursor-pointer hover:bg-zinc-800/80 transition-all">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-zinc-800"></div>
+<div class="flex items-center gap-4 pl-2">
+<div class="w-12 h-12 rounded-xl bg-zinc-800 flex items-center justify-center text-zinc-400 border border-white/5 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined">design_services</span>
+</div>
+<div>
+<h3 class="font-headline text-lg font-bold text-white">Draft Asset Pipeline</h3>
+<p class="font-body text-sm text-zinc-500 mt-0.5">Documentation • 2h est.</p>
+</div>
+</div>
+<div class="bg-black/40 text-zinc-400 border border-white/10 px-3 py-1 rounded-full text-[11px] font-bold">
+                        +30 XP
+                    </div>
+</div>
+<!-- Quest Card 3 -->
+<div class="bg-zinc-900/50 border border-white/5 rounded-2xl p-5 relative overflow-hidden flex items-center justify-between group cursor-pointer hover:bg-zinc-800/80 transition-all">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-zinc-800"></div>
+<div class="flex items-center gap-4 pl-2">
+<div class="w-12 h-12 rounded-xl bg-zinc-800 flex items-center justify-center text-zinc-400 border border-white/5 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined">bug_report</span>
+</div>
+<div>
+<h3 class="font-headline text-lg font-bold text-white">Resolve Collision Bug</h3>
+<p class="font-body text-sm text-zinc-500 mt-0.5">QA Phase • Minor</p>
+</div>
+</div>
+<div class="bg-black/40 text-zinc-400 border border-white/10 px-3 py-1 rounded-full text-[11px] font-bold">
+                        +15 XP
+                    </div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-6 left-1/2 -translate-x-1/2 w-[90%] max-w-md rounded-2xl bg-zinc-900/80 backdrop-blur-xl border border-white/10 shadow-[0_24px_48px_rgba(0,0,0,0.6)] z-50 px-4 py-3 flex justify-around items-center">
+<!-- Active: Home -->
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-primary to-primary-container text-on-primary rounded-xl w-11 h-11 shadow-lg shadow-primary/20" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+</a>
+<!-- Inactive -->
+<a class="flex flex-col items-center justify-center text-zinc-400 hover:text-white transition-colors p-2" href="#">
+<span class="material-symbols-outlined">swords</span>
+</a>
+<a class="flex flex-col items-center justify-center text-zinc-400 hover:text-white transition-colors p-2" href="#">
+<span class="material-symbols-outlined">timer</span>
+</a>
+<a class="flex flex-col items-center justify-center text-zinc-400 hover:text-white transition-colors p-2" href="#">
+<span class="material-symbols-outlined">leaderboard</span>
+</a>
+<a class="flex flex-col items-center justify-center text-zinc-400 hover:text-white transition-colors p-2" href="#">
+<span class="material-symbols-outlined">person</span>
+</a>
+</nav>
+</body></html>

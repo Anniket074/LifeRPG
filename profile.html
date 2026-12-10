@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Obsidian Odyssey - Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed-variant": "#005236",
+                        "on-secondary-container": "#00311f",
+                        "on-secondary-fixed": "#002113",
+                        "on-background": "#e2e2e8",
+                        "secondary-container": "#00a572",
+                        "on-tertiary-fixed": "#2a1700",
+                        "on-tertiary-container": "#ffe1c0",
+                        "tertiary-container": "#905b00",
+                        "on-error": "#690005",
+                        "on-tertiary": "#472a00",
+                        "surface-container-lowest": "#000000",
+                        "on-surface": "#e2e2e8",
+                        "primary": "#d0bcff",
+                        "secondary-fixed": "#6ffbbe",
+                        "tertiary-fixed": "#ffddb8",
+                        "secondary-fixed-dim": "#4edea3",
+                        "inverse-primary": "#6d3bd7",
+                        "on-primary": "#3c0091",
+                        "surface-dim": "#000000",
+                        "primary-fixed": "#e9ddff",
+                        "on-secondary": "#003824",
+                        "on-surface-variant": "#ccc3d8",
+                        "secondary": "#4edea3",
+                        "tertiary-fixed-dim": "#ffb95f",
+                        "on-primary-fixed-variant": "#5516be",
+                        "primary-fixed-dim": "#d0bcff",
+                        "primary-container": "#7645e0",
+                        "surface": "#000000",
+                        "surface-tint": "#d0bcff",
+                        "surface-container-highest": "#333539",
+                        "error": "#ffb4ab",
+                        "surface-variant": "#1a1c20",
+                        "tertiary": "#ffb95f",
+                        "surface-container-low": "#111317",
+                        "inverse-on-surface": "#2f3035",
+                        "error-container": "#93000a",
+                        "on-primary-fixed": "#23005c",
+                        "inverse-surface": "#e2e2e8",
+                        "surface-container": "#0c0e12",
+                        "surface-bright": "#1e2024",
+                        "on-error-container": "#ffdad6",
+                        "on-tertiary-fixed-variant": "#653e00",
+                        "outline-variant": "#4a4455",
+                        "outline": "#958da1",
+                        "on-primary-container": "#ece1ff",
+                        "background": "#000000",
+                        "surface-container-high": "#1a1c20"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Inter", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #000000; }
+        h1, h2, h3, h4, h5, h6, .font-headline { font-family: 'Manrope', sans-serif; }
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-32">
+<!-- Top Navigation / Header -->
+<header class="flex justify-between items-center px-6 pt-8 pb-4 w-full max-w-7xl mx-auto">
+<div class="invisible w-10"></div> <!-- Spacer for centering -->
+<h1 class="text-on-surface font-headline font-bold text-2xl tracking-tight">Profile</h1>
+<button class="w-12 h-12 flex items-center justify-center rounded-full bg-surface-container-high text-on-surface hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+</header>
+<main class="max-w-4xl mx-auto px-6 space-y-12">
+<!-- Profile Hero Section -->
+<section class="flex flex-col items-center justify-center pt-8 pb-4">
+<div class="relative mb-6">
+<div class="w-32 h-32 rounded-full overflow-hidden border-4 border-surface-container-highest relative z-10 shadow-[0_24px_48px_rgba(0,0,0,0.6)]">
+<img alt="Avatar" class="w-full h-full object-cover" data-alt="Portrait of a young professional with dark hair against a deep studio background with subtle cool lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGdyxd0oSeMrflKHY2uy-DkQ5xjt_ajBt0_NLSeT09ELizN2zqP-hfzKDiGcd_XxZEXhKIbtqJ3KrF1v71FKfbAJ2bQlUmWUVmQI7tTjPWMF4hU95CrmV7y3zZAidMLXR9CO_9HaLRnB7aFwAiZXbeEfbpjxvCeqtbQc01XCHjVKoFyaO63NRoN2kq3S3B7gVlSvQSCuq1uO1tZvbgCLHMjoGywA2oKsgLceNDN12lioeo3RjsyrteKUf-B4mud-05PzHTTsp7WZY"/>
+</div>
+<!-- Subtle glow behind avatar -->
+<div class="absolute inset-0 rounded-full bg-primary/20 blur-2xl z-0 scale-125"></div>
+<!-- Level Badge -->
+<div class="absolute -bottom-2 left-1/2 -translate-x-1/2 z-20 bg-surface-container-highest px-4 py-1 rounded-full flex items-center gap-1 shadow-lg border border-outline-variant/30">
+<span class="material-symbols-outlined text-tertiary text-sm" data-icon="military_tech" data-weight="fill" style="font-variation-settings: 'FILL' 1;">military_tech</span>
+<span class="font-headline font-bold text-sm text-tertiary">Lvl 8</span>
+</div>
+</div>
+<h2 class="font-headline text-4xl font-bold tracking-tight text-on-surface mb-2">Alex Mercer</h2>
+<p class="font-body text-primary font-medium">Junior Game Developer</p>
+</section>
+<!-- XP & Progression -->
+<section class="bg-surface-container-high rounded-xl p-8 relative overflow-hidden border border-outline-variant/10">
+<!-- Decorative gradient orb -->
+<div class="absolute -top-10 -right-10 w-40 h-40 bg-primary/10 rounded-full blur-3xl pointer-events-none"></div>
+<div class="flex justify-between items-end mb-4 relative z-10">
+<div>
+<h3 class="font-headline text-xl font-bold text-on-surface mb-1">Current Journey</h3>
+<p class="font-body text-on-surface-variant text-sm">2,450 / 3,000 XP to Level 9</p>
+</div>
+<div class="text-right">
+<span class="font-headline text-3xl font-extrabold text-primary">82%</span>
+</div>
+</div>
+<div class="h-4 w-full bg-surface-container-highest rounded-full overflow-hidden relative z-10">
+<div class="h-full bg-gradient-to-r from-primary to-primary-container rounded-full w-[82%] relative">
+<!-- Subtle shimmer -->
+<div class="absolute top-0 right-0 bottom-0 w-8 bg-white/20 blur-[2px] rounded-full"></div>
+</div>
+</div>
+<div class="flex items-center gap-3 mt-6 pt-6 border-t border-surface-container-highest/50 relative z-10">
+<div class="w-10 h-10 rounded-full bg-secondary-container/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary" data-icon="local_fire_department" data-weight="fill" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+</div>
+<div>
+<p class="font-headline font-bold text-on-surface">14 Day Streak</p>
+<p class="font-body text-xs text-on-surface-variant">Keep the momentum going!</p>
+</div>
+</div>
+</section>
+<!-- Stats Bento Grid -->
+<section>
+<h3 class="font-headline text-2xl font-bold text-on-surface mb-6">Statistics</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Stat Card 1 -->
+<div class="bg-surface-container-high rounded-xl p-6 flex flex-col justify-between min-h-[140px] border border-outline-variant/10">
+<div class="flex justify-between items-start">
+<div class="w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="swords">swords</span>
+</div>
+</div>
+<div class="mt-4">
+<p class="font-headline text-3xl font-bold text-on-surface">42</p>
+<p class="font-body text-sm text-on-surface-variant">Quests Completed</p>
+</div>
+</div>
+<!-- Stat Card 2 -->
+<div class="bg-surface-container-high rounded-xl p-6 flex flex-col justify-between min-h-[140px] border border-outline-variant/10">
+<div class="flex justify-between items-start">
+<div class="w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center">
+<span class="material-symbols-outlined text-tertiary" data-icon="timer">timer</span>
+</div>
+</div>
+<div class="mt-4">
+<p class="font-headline text-3xl font-bold text-on-surface">128<span class="text-lg text-on-surface-variant font-normal">h</span></p>
+<p class="font-body text-sm text-on-surface-variant">Focus Hours</p>
+</div>
+</div>
+<!-- Stat Card 3 (Full Width Span) -->
+<div class="bg-surface-container-low rounded-xl p-6 md:col-span-2 flex items-center justify-between border border-outline-variant/20">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-tertiary-container flex items-center justify-center shadow-lg">
+<span class="material-symbols-outlined text-on-tertiary-container" data-icon="workspace_premium" data-weight="fill" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+</div>
+<div>
+<p class="font-headline font-bold text-on-surface">Master Achiever</p>
+<p class="font-body text-xs text-on-surface-variant">Top 5% of users this month</p>
+</div>
+</div>
+<button class="px-4 py-2 rounded-full bg-transparent border border-outline-variant/20 text-primary font-body text-sm hover:bg-surface-container-highest transition-colors">
+                    View Badges
+                </button>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full flex justify-around items-center px-4 pb-8 z-50 md:hidden">
+<div class="fixed bottom-6 left-1/2 -translate-x-1/2 w-[90%] rounded-full bg-[#1A1C20]/80 backdrop-blur-xl shadow-[0_24px_48px_rgba(0,0,0,0.8)] border border-white/5 flex justify-around items-center px-2 py-2">
+<a class="flex flex-col items-center justify-center text-[#E2E2E8] opacity-60 hover:opacity-100 transition-opacity w-12 h-12" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="dashboard">dashboard</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#E2E2E8] opacity-60 hover:opacity-100 transition-opacity w-12 h-12" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="swords">swords</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#E2E2E8] opacity-60 hover:opacity-100 transition-opacity w-12 h-12" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="timer">timer</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#E2E2E8] opacity-60 hover:opacity-100 transition-opacity w-12 h-12" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="leaderboard">leaderboard</span>
+</a>
+<!-- Active Nav Item -->
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-[#D0BCFF] to-[#7645E0] text-[#3C0091] rounded-full w-12 h-12 scale-90 duration-200" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="person" data-weight="fill" style="font-variation-settings: 'FILL' 1;">person</span>
+</a>
+</div>
+</nav>
+<!-- Desktop Side Nav (Visible only on md+) -->
+<aside class="hidden md:flex fixed left-0 top-0 h-full w-24 bg-surface-container-low flex-col items-center py-8 z-40 border-r border-outline-variant/10">
+<div class="flex-1 flex flex-col gap-8 w-full items-center mt-16">
+<a class="flex flex-col items-center justify-center text-[#E2E2E8] opacity-60 hover:opacity-100 transition-opacity w-12 h-12" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="dashboard">dashboard</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#E2E2E8] opacity-60 hover:opacity-100 transition-opacity w-12 h-12" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="swords">swords</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#E2E2E8] opacity-60 hover:opacity-100 transition-opacity w-12 h-12" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="timer">timer</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#E2E2E8] opacity-60 hover:opacity-100 transition-opacity w-12 h-12" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="leaderboard">leaderboard</span>
+</a>
+<!-- Active Nav Item -->
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-[#D0BCFF] to-[#7645E0] text-[#3C0091] rounded-full w-12 h-12 scale-90 duration-200 shadow-[0_0_20px_rgba(208,188,255,0.4)]" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="person" data-weight="fill" style="font-variation-settings: 'FILL' 1;">person</span>
+</a>
+</div>
+</aside>
+</body></html>

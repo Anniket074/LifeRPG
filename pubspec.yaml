@@ -1,0 +1,36 @@
+name: liferpg
+description: A gamified productivity engine
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # State management
+  provider: ^6.1.1
+  # Local database
+  sqflite: ^2.3.0
+  path_provider: ^2.1.2
+  # Key-value storage for simple flags (like onboarding)
+  shared_preferences: ^2.2.2
+  # Icons
+  cupertino_icons: ^1.0.2
+  sqflite_common_ffi: ^2.4.0+2
+  google_fonts: ^8.0.2
+  sqflite_common_ffi_web: ^1.1.1
+  google_generative_ai: ^0.4.7
+  http: ^1.6.0
+  flutter_local_notifications: ^21.0.0
+  timezone: ^0.11.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
